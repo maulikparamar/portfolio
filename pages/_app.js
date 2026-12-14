@@ -1,14 +1,11 @@
-import '../styles/globals.css';
-import 'tailwindcss/tailwind.css';
-import 'react-toastify/dist/ReactToastify.css';
-import Navbar from '../component/Navbar';
+import "@fontsource-variable/inter"
+import "@fontsource-variable/jetbrains-mono"
+import "tailwindcss/tailwind.css"
+import "react-toastify/dist/ReactToastify.css"
+import "../styles/globals.css"
+
 function MyApp({ Component, pageProps }) {
-    return (
-        <>
-            <Navbar />
-            <Component {...pageProps} />
-        </>
-    );
+    return <Component {...pageProps} />
 }
 
-export default MyApp;
+export default MyApp

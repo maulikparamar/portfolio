@@ -1,6 +1,16 @@
-import Particlesjsxs from '../component/Particlesjsxs';
+import { useEffect, useRef } from 'react';
 import { ToastContainer, toast } from 'react-toastify';
+
+import Particlesjsxs from '../component/Particlesjsxs';
+
+
 const Contact = () => {
+
+
+
+
+
+
     const click = () => {
         toast(' 🤟😄This Process Is Not Available', {
             position: 'top-right',
@@ -13,7 +23,10 @@ const Contact = () => {
         });
     };
     return (
+        
         <>
+
+
             <ToastContainer />
             <Particlesjsxs />
             <div className="h-full z-20 relative rounded py-5 gap-5 md:px-12 px-6 bg-white border-2  border-black max-w-5xl mx-auto flex flex-col  my-14">
